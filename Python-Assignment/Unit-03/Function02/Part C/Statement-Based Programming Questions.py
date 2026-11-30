@@ -13,3 +13,15 @@ quantity = int(input("Enter quantity: "))
 bill_amount = calculate_bill(price, quantity)
 
 print("Total Bill =", bill_amount)
+
+def convert_time(total_minutes):
+    hours = total_minutes // 60
+    minutes = total_minutes % 60
+    return hours, minutes
+
+total_minutes = int(input("Enter total minutes: "))
+
+hours, minutes = convert_time(total_minutes)
+
+print("Hours =", hours)
+print("Minutes =", minutes)
