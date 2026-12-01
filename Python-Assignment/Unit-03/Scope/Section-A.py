@@ -139,6 +139,75 @@ print(last_value)
 # print(result)
 #  loop will not start because count is start with 5 and is not greater than 5.
 
+# Q14. Loop Variable Inside a Function
+
+def calculate():
+    for number in range(3):
+        pass
+
+    print(number)
+
+calculate()
+# 2
+
+# Q15. Accessing a Function's Local Variable Outside the Function
+
+def calculate():
+    result = 25
+    print(result)
+
+calculate()
+# 25 and the err
+
+# Q16. Nested Function and Enclosing Scope
+
+def outer():
+    number = 40
+
+    def inner():
+        print(number)
+
+    inner()
+
+outer()
+# 40
+
+# Q17. Local, Enclosing, and Global Variables
+
+value = 100
+
+def outer():
+    value = 50
+
+    def inner():
+        value = 20
+        print("Inner:", value)
+
+    inner()
+    print("Outer:", value)
+
+outer()
+print("Global:", value)
+# 20,50,100
+
+# Q18. Updating an Enclosing Variable with nonlocal
+
+def outer():
+    count = 5
+
+    def inner():
+        nonlocal count
+        count = count + 3
+        print("Inner:", count)
+
+    inner()
+    print("Outer:", count)
+
+outer()
+# 8,8
+
+
+
 
 
 
