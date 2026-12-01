@@ -46,3 +46,26 @@ addition(num1, num2)
 subtraction(num1, num2)
 multiplication(num1, num2)
 division(num1, num2)
+
+# Q21. Student Marks and Result Display
+# Write a function named display_result() that accepts a student's name and marks.
+
+# Requirements:
+
+# Store the student's name and marks in local variables or parameters.
+# Calculate the percentage assuming the total marks are 100.
+# Print the student's name, marks, and percentage.
+# Call the function for at least three students.
+# Use the same parameter names in the function; each call should work independently.
+
+
+def display_result(name, marks):
+    percentage = (marks / 100) * 100
+
+    print("Student Name:", name)
+    print("Marks:", marks)
+    print("Percentage:", percentage, "%")
+ 
+display_result("Rahul", 85)
+display_result("Priya", 90)
+display_result("Amit", 75)
