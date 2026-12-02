@@ -69,3 +69,21 @@ def display_result(name, marks):
 display_result("Rahul", 85)
 display_result("Priya", 90)
 display_result("Amit", 75)
+
+
+# Q22. Counter Using a Global Variable
+# Create a global variable named visitor_count and initialize it to 0.
+
+# Write a function named record_visit().
+
+# Requirements:
+
+# Use the global keyword to update visitor_count.
+# Increase the count by 1 every time the function is called.
+# Print the updated visitor count.
+# Call the function at least five times.
+# Finally, print the total number of visitors outside the function.
+
+
+
+
