@@ -33,7 +33,7 @@ console.log(person.hobbies[0]);
 console.log(person.address.city);
     
 // Create an object that includes all six types of values: string, number, boolean, array, nested object, and a method.
-const person = {
+const types= {
     name: "John",                    // String
     age: 25,                         // Number
     isStudent: true,                 // Boolean
@@ -47,12 +47,12 @@ const person = {
     }
 };
 
-console.log(person.name);        // John
-console.log(person.hobbies[0]);  // reading
-console.log(person.address.city);// Delhi
-console.log(person.greet());     // Hello, John
+console.log(types.name);        // John
+console.log(types.hobbies[0]);  // reading
+console.log(types.address.city);// Delhi
+console.log(types.greet());     // Hello, John
 // Write an object named student that has a method returning a greeting message using the student’s name.
-const person = {
+const student = {
     name: "John",                    // String
    
     greet: function() {              // Method (function)
@@ -61,4 +61,4 @@ const person = {
 };
 
 
-console.log(person.greet());     // Hello, John
+console.log(student.greet());     // Hello, John
