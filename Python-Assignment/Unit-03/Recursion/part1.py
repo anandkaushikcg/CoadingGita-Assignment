@@ -42,3 +42,11 @@ print(answer(3))
 # nothing will return the reason is (n + answer(n - 1)) is wrong
 
 
+# Section B — Basic Recursive Problems
+
+# Write countdown(n) that prints every integer from n down to 1, then prints "Done!".
+
+# Constraint: n is a non-negative integer.
+
+# Examples:
+
