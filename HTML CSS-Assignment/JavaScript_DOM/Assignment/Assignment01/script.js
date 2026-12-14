@@ -27,3 +27,18 @@ btn3.addEventListener("click", function(){
    
     count++
 })
+
+const input = document.getElementById("input");
+const counter = document.getElementById("counter");
+
+input.addEventListener("input", function () {
+  const length = input.value.length;
+
+  counter.innerHTML = "Characters: " + length;
+
+  if (length > 40) {
+    counter.style.color = "red";
+  } else {
+    counter.style.color = "black";
+  }
+});
